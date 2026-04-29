@@ -6,7 +6,7 @@ import numpy as np
 import plotly.express as px
 
 # --- 1. CONFIGURATION ET INITIALISATION ---
-st.set_page_config(page_title="AgroPredict", layout="wide")
+st.set_page_config(page_title="Pigdata🐖", layout="wide")
 
 def create_connection():
     return sqlite3.connect('elevage.db')
@@ -49,7 +49,7 @@ conn.close()
 # --- DESIGN HEADER ---
 st.markdown("""
     <div style="background-color:#2ecc71;padding:15px;border-radius:10px;margin-bottom:20px">
-    <h1 style="color:white;text-align:center;margin:0;">🐖 AgroPredict</h1>
+    <h1 style="color:white;text-align:center;margin:0;">🐖 PigData</h1>
     <p style="color:white;text-align:center;margin:0;">Analyse de Données & Performance Géographique</p>
     </div> 
     """, unsafe_allow_html=True)
